@@ -1,0 +1,6 @@
+{
+  "name": "Soda Punch",
+  "description": "A modern, vibrant, and fully responsive website for Soda Punch, a soda and mocktail bar in Karachi. Open daily 5:00 PM – 4:00 AM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
